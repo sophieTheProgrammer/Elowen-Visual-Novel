@@ -4,41 +4,22 @@
 # name of the character.
 
 define e = Character("Elowen", color="#d4be44")
-define r = Character("Rohan", color="#5fa953")
-define d = Character("Derran", color="#ffffff")
-define textbox_ratio = gui.textbox_height / config.screen_height
-
-# The game starts here.
+define r = Character("Rohan", color="#5fa953", image="rohan")
+define d = Character("Derran", color="#ffffff", image="derran")
 
 label start:
-    $ renpy.log(textbox_ratio)
-    # Show a background. This uses a placeholder by default, but you can
-    # add a file (named either "bg room.png" or "bg room.jpg") to the
-    # images directory to show it.
 
     scene bg kitchen
-    # This shows a character sprite. A placeholder is used, but you can
-    # replace it by adding a file named "eileen happy.png" to the images
-    # directory.
-
-
-    # These display lines of dialogue.
 
     "Derran nervously looks back and forth, before mustering up the courage to tap Rohan on the shoulder."
-    
+    show derran at left
     "It's his first day on the job."    
-    
     d "Can you try this?"
-    
-    show rohan at right
-
     "Derran offers the freshly cooked steak he's holding."
-
-    show rohan crossed
-
+    show rohan at right
     r "Let me see."
     "Rohan cuts out a piece, and slowly chewing it."
-
+    r crossed "CROSSED HANDS"
     menu:
         "Tell Derran that it's horrible.":
             r "This dish is horrible."
