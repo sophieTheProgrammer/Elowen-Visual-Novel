@@ -19,27 +19,25 @@ label start:
     show rohan at right
     r "Let me see."
     "Rohan cuts out a piece, and slowly chewing it."
-    r crossed "CROSSED HANDS"
     menu:
         "Tell Derran that it's horrible.":
-            r "This dish is horrible."
+            r crossed "This dish is horrible."
+            show derran embarrased
             r "I don't think anyone would want to eat this."
         "Try to tell him nicely.":
-            r "This dish is horrible."
+            r crossed "This dish is horrible."
             r "I don't think anyone would want to eat this."
-
+            show derran embarrased
             r "(Oops.)"
             r "(It tasted horrible anyway.)"
 
             r "I don't think we should bring it out."
+    show derran
     
     "He leaves barely touched piece of steak on the counter."
     
-    show rohan blinked
+    r @ blinked "This isn't going to win anything...)"    
     
-    r "(This isn't going to win anything...)"    
-    
-    show rohan
     d "oh ok.."
     d "is there anything I can do to make it better?"
 
